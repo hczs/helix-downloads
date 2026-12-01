@@ -1,11 +1,11 @@
 {
   "channel": "testing",
-  "version": "2026.12.01",
+  "version": "2026.12.01.3",
   "assets": {
     "linux": {
-      "url": "https://github.com/hczs/helix-downloads/releases/download/testing-v2026.12.01/Helix-testing-2026.12.01-linux-x64.run",
-      "bytes": 438336870,
-      "sha256": "2d75c2f70c674819d97ba9e160bdfd172260da6263160e36bbc90114f61f3a35"
+      "url": "https://github.com/hczs/helix-downloads/releases/download/testing-v2026.12.01.3/Helix-testing-2026.12.01.3-linux-x64.run",
+      "bytes": 438362321,
+      "sha256": "a2e631a7b6673ef0087c2e1a743057450a26f96258ede24dc08df71bb747859c"
     }
   }
 }
