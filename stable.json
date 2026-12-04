@@ -1,11 +1,11 @@
 {
   "channel": "stable",
-  "version": "2026.12.01.3",
+  "version": "2026.12.04",
   "assets": {
     "linux": {
-      "url": "https://github.com/hczs/helix-downloads/releases/download/stable-v2026.12.01.3/Helix-stable-2026.12.01.3-linux-x64.run",
-      "bytes": 438347190,
-      "sha256": "9643b77a705190f6057214460b5e8b217593a0b1ecf91646166529fc924930ad"
+      "url": "https://github.com/hczs/helix-downloads/releases/download/stable-v2026.12.04/Helix-stable-2026.12.04-linux-x64.run",
+      "bytes": 127512354,
+      "sha256": "b1b62d47a713f8000a049c3dfb5d67ba78a050993db90a0e085a08e51aeb91d8"
     }
   }
 }
